@@ -2,7 +2,7 @@
 
 # Liquid Protocol
 
-[![Open in Hanzo](https://hanzo.app/badges/open-in-hanzo.svg)](https://hanzo.app/dev/open?repo=github.com/luxfi/liquid&ref=main&action=open) [![Edit with Hanzo](https://hanzo.app/badges/edit-with-hanzo.svg)](https://hanzo.app/dev/open?repo=github.com/luxfi/liquid&ref=main&action=edit)
+[![Open in Hanzo](https://hanzo.app/badges/open-in-hanzo.svg)](https://hanzo.app/dev/open?repo=lux.network/liquid&ref=main&action=open) [![Edit with Hanzo](https://hanzo.app/badges/edit-with-hanzo.svg)](https://hanzo.app/dev/open?repo=lux.network/liquid&ref=main&action=edit)
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![Solidity](https://img.shields.io/badge/Solidity-0.8.28-363636.svg)](https://soliditylang.org/)
@@ -147,7 +147,7 @@ one market per run, on Lux mainnet/testnet/devnet and local dev `1337`/`31337`.
 ## Quickstart
 
 ```bash
-git clone https://github.com/luxfi/liquid.git
+git clone https://github.com/luxdao/liquid.git
 cd liquid
 forge install
 forge build

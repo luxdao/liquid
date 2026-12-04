@@ -12,7 +12,7 @@ jobs:
   docker:
     uses: hanzoai/.github/.github/workflows/docker-build.yml@main
     with:
-      image: ghcr.io/luxfi/liquid-docs
+      image: oci.hanzo.ai/luxdao/liquid-docs
       context: docs
       dockerfile: Dockerfile
       platforms: linux/amd64

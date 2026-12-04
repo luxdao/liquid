@@ -62,7 +62,7 @@ const config = {
           routeBasePath: "user",
           sidebarPath: require.resolve("./sidebars/sidebarsUser.js"),
           editUrl:
-            "https://github.com/luxfi/liquid/edit/main/docs/",
+            "https://github.com/luxdao/liquid/edit/main/docs/",
           showLastUpdateAuthor: true,
           showLastUpdateTime: true,
         },
@@ -84,7 +84,7 @@ const config = {
         routeBasePath: "dev",
         sidebarPath: require.resolve("./sidebars/sidebarsDev.js"),
         editUrl:
-          "https://github.com/luxfi/liquid/edit/main/docs/docs/dev/",
+          "https://github.com/luxdao/liquid/edit/main/docs/docs/dev/",
         showLastUpdateAuthor: true,
         showLastUpdateTime: true,
       },
@@ -99,7 +99,7 @@ const config = {
         routeBasePath: "governance",
         sidebarPath: require.resolve("./sidebars/sidebarsGovernance.js"),
         editUrl:
-          "https://github.com/luxfi/liquid/edit/main/docs/docs/governance/",
+          "https://github.com/luxdao/liquid/edit/main/docs/docs/governance/",
         showLastUpdateAuthor: true,
         showLastUpdateTime: true,
       },
@@ -114,7 +114,7 @@ const config = {
         routeBasePath: "projects",
         sidebarPath: require.resolve("./sidebars/sidebarsProjects.js"),
         editUrl:
-          "https://github.com/luxfi/liquid/edit/main/docs/docs/projects/",
+          "https://github.com/luxdao/liquid/edit/main/docs/docs/projects/",
         showLastUpdateAuthor: true,
         showLastUpdateTime: true,
       },
@@ -142,7 +142,7 @@ const config = {
         content:
           "These docs are in active development. Expect gaps and changes. " +
           '<a href="https://discord.gg/luxdefi">Get support</a> · ' +
-          '<a href="https://github.com/luxfi/liquid/issues/new">Report an issue</a>',
+          '<a href="https://github.com/luxdao/liquid/issues/new">Report an issue</a>',
         backgroundColor: "#111111",
         textColor: "#ffffff",
         isCloseable: false,
@@ -188,7 +188,7 @@ const config = {
             label: "Integrations",
           },
           {
-            href: "https://github.com/luxfi/liquid",
+            href: "https://github.com/luxdao/liquid",
             label: "GitHub",
             position: "right",
           },
@@ -240,7 +240,7 @@ const config = {
             items: [
               {
                 label: "GitHub",
-                href: "https://github.com/luxfi",
+                href: "https://github.com/luxdao",
               },
               {
                 label: "Lux Network",

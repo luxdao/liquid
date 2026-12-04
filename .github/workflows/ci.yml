@@ -48,7 +48,7 @@ jobs:
         id: version
         run: echo "VERSION=${GITHUB_REF#refs/tags/v}" >> $GITHUB_OUTPUT
 
-      - name: Publish @luxfi/liquid
+      - name: Publish @luxdao/liquid
         run: |
           npm version ${{ steps.version.outputs.VERSION }} --no-git-tag-version --allow-same-version
           npm publish --access public

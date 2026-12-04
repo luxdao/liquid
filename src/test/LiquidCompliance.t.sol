@@ -3,8 +3,8 @@ pragma solidity ^0.8.28;
 
 import "forge-std/Test.sol";
 import {LiquidCompliance} from "../LiquidCompliance.sol";
-import {IIdentityRegistry} from "@luxfi/erc-3643/contracts/registry/interface/IIdentityRegistry.sol";
-import {IIdentity} from "@luxfi/onchain-id/contracts/interface/IIdentity.sol";
+import {IIdentityRegistry} from "@luxdao/erc-3643/contracts/registry/interface/IIdentityRegistry.sol";
+import {IIdentity} from "@luxdao/onchain-id/contracts/interface/IIdentity.sol";
 
 contract MockIdentity {
     mapping(uint256 => bytes32[]) private _claims;

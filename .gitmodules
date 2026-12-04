@@ -24,10 +24,10 @@
 	url = https://github.com/morpho-org/vault-v2
 [submodule "lib/erc-3643"]
 	path = lib/erc-3643
-	url = git@github.com:luxfi/erc-3643.git
+	url = git@github.com:luxdao/erc-3643.git
 [submodule "lib/onchain-id"]
 	path = lib/onchain-id
-	url = git@github.com:luxfi/onchain-id.git
+	url = git@github.com:luxdao/onchain-id.git
 [submodule "lib/alchemix-v3"]
 	path = lib/alchemix-v3
 	url = https://github.com/alchemix-finance/v3-poc

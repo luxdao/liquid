@@ -1,9 +1,9 @@
 // SPDX-License-Identifier: MIT
 pragma solidity 0.8.28;
 
-import {Ownable} from "@luxfi/oz/access/Ownable.sol";
-import {IIdentityRegistry} from "@luxfi/erc-3643/contracts/registry/interface/IIdentityRegistry.sol";
-import {IIdentity} from "@luxfi/onchain-id/contracts/interface/IIdentity.sol";
+import {Ownable} from "@luxdao/oz/access/Ownable.sol";
+import {IIdentityRegistry} from "@luxdao/erc-3643/contracts/registry/interface/IIdentityRegistry.sol";
+import {IIdentity} from "@luxdao/onchain-id/contracts/interface/IIdentity.sol";
 
 /// @title  LiquidCompliance
 /// @notice Per-vault compliance gate for Liquid redemptions on regulated
